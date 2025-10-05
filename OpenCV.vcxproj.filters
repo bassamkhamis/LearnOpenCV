@@ -1,0 +1,98 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Source Files\learnOpenCV">
+      <UniqueIdentifier>{afe264a0-f90b-442d-9380-33c1d4bbdd4b}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="img_readWriteShow.cpp">
+      <Filter>Source Files\learnOpenCV</Filter>
+    </ClCompile>
+    <ClCompile Include="vid_readWriteShow.cpp">
+      <Filter>Source Files\learnOpenCV</Filter>
+    </ClCompile>
+    <ClCompile Include="resize.cpp">
+      <Filter>Source Files\learnOpenCV</Filter>
+    </ClCompile>
+    <ClCompile Include="cropping.cpp">
+      <Filter>Source Files\learnOpenCV</Filter>
+    </ClCompile>
+    <ClCompile Include="img_rotate_transform.cpp">
+      <Filter>Source Files\learnOpenCV</Filter>
+    </ClCompile>
+    <ClCompile Include="annotation.cpp">
+      <Filter>Source Files\learnOpenCV</Filter>
+    </ClCompile>
+    <ClCompile Include="filter_conv.cpp">
+      <Filter>Source Files\learnOpenCV</Filter>
+    </ClCompile>
+    <ClCompile Include="simpleBlobdetection.cpp">
+      <Filter>Source Files\learnOpenCV</Filter>
+    </ClCompile>
+    <ClCompile Include="thesholding.cpp">
+      <Filter>Source Files\learnOpenCV</Filter>
+    </ClCompile>
+    <ClCompile Include="edgeDetection.cpp">
+      <Filter>Source Files\learnOpenCV</Filter>
+    </ClCompile>
+    <ClCompile Include="mouse_trackbar.cpp">
+      <Filter>Source Files\learnOpenCV</Filter>
+    </ClCompile>
+    <ClCompile Include="contour.cpp">
+      <Filter>Source Files\learnOpenCV</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="test.jpg">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="grayscale_image.jpg">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="image_car.jpg">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="image-15.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="sample.jpg">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="wood.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="input_image.jpg">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="BlobTest.jpg">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="input_image-2.jpg">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="contour.jpg">
+      <Filter>Resource Files</Filter>
+    </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <Media Include="vid_planner.mp4">
+      <Filter>Resource Files</Filter>
+    </Media>
+  </ItemGroup>
+</Project>
