@@ -57,6 +57,9 @@
     <ClCompile Include="contour.cpp">
       <Filter>Source Files\learnOpenCV</Filter>
     </ClCompile>
+    <ClCompile Include="HybridImage.h">
+      <Filter>Source Files\learnOpenCV</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <Image Include="test.jpg">

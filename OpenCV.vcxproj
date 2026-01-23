@@ -138,6 +138,7 @@
     <ClCompile Include="cropping.cpp" />
     <ClCompile Include="edgeDetection.cpp" />
     <ClCompile Include="filter_conv.cpp" />
+    <ClCompile Include="HybridImage.h" />
     <ClCompile Include="img_readWriteShow.cpp" />
     <ClCompile Include="img_rotate_transform.cpp" />
     <ClCompile Include="main.cpp">
